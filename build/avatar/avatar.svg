@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <rect width="1000" height="1000" fill="#000"/>
+  <!-- the flag over the t, grey like the hatching on the org page -->
+  <path d="M407 231 L530 203 L530 301 L407 301 Z" fill="#a3a3a3"/>
+  <!-- the t, traced from the brand mark -->
+  <path d="M356 339 L618 339 L643 426 L530 426 L530 648 C530 672 538 690 558 693 L607 693 L607 782 Q607 793 594 793 L540 793 C440 793 407 745 407 630 L407 426 L356 426 Z" fill="#fff"/>
+</svg>

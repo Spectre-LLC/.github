@@ -1,0 +1,15 @@
+{
+  "name": "spectre-org-profile-build",
+  "private": true,
+  "type": "module",
+  "description": "Builds profile/spectre.svg, the Spectre-LLC organisation page on GitHub.",
+  "scripts": {
+    "ascii": "node logo2ascii.mjs 120 eight ascii.json",
+    "page": "node poster.mjs ascii.json ../profile/spectre.svg",
+    "build": "npm run ascii && npm run page",
+    "avatar": "node avatar/export.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
